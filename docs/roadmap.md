@@ -95,6 +95,13 @@ Why what exists is shaped the way it is belongs in the [decision record](decisio
   The route to weigh it against needs no new class: the consumer stays on the previous release through its composer constraint, at the cost of every other update.
   Trigger: none needed — a check to run soon, and before the next release that raises a floor a consumer might not meet.
 
+- **`ergebnis/composer-normalize` in the package tier.**
+  A library's `composer.json` gets a normalised shape the same way its PHP gets ECS: a requirement, a check step in `app-checks` running it with `--dry-run`, and an entry point that fixes.
+  It also settles a gap the engine leaves: a requirement a sync adds lands at the end of its section, and composer itself has no command that only sorts.
+  Unchecked so far: whether its package order matches composer's own `sort-packages` order, how much more of the file it rewrites than the order, and whether it keeps a manifest's indentation.
+  It installs as a composer plugin, so it meets the `allow-plugins` question recorded for `ProjectStandard` below.
+  Trigger: none needed — a family to pick up soon.
+
 ## Deferred, with recorded triggers
 
 - **Deptrac is agreed in shape and not shipped.**
