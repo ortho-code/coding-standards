@@ -120,7 +120,7 @@ final class PackageStandard extends Standard
     private function enforceRector(Package $package): void
     {
         $this->addRule(new RectorBaseSet(set: $package->path('package/rector.php')));
-        $this->addRule(new ComposerRequirement(package: 'rector/rector', constraint: VersionConstraint::fromString('^2.5')));
+        $this->addRule(new ComposerRequirement(package: 'rector/rector', constraint: VersionConstraint::fromString('^2.9.7')));
         $this->addRule(new ComposerScript(name: 'app-rector', commands: ['rector process --dry-run']));
         $this->addRule(new ComposerScript(name: 'app-rector-fix', commands: ['rector process']));
     }

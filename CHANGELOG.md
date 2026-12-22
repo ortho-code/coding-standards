@@ -2,6 +2,12 @@
 
 What changed in each release, for the repositories that adopt this standard.
 
+## Unreleased
+
+**The shared Rector set runs on Rector 2.9 again.** Rector 2.9 removed sets and a rule the set named, so `rector process` stopped with "Undefined constant" on any repository that installed it.
+Both tiers now require `rector/rector` `^2.9.7`; the next `sync` raises your constraint, and `composer update rector/rector --with-all-dependencies` installs it, since Rector 2.9 also needs a newer PHPStan.
+The set asks for the same rules as before; Rector 2.9 itself deprecated some of them, such as `NewMethodCallWithoutParenthesesRector`, so a run may change less than it used to.
+
 ## 0.4.0 — 2026-10-01
 
 **The GitHub workflows are no longer managed blocks.** `standards.yml` and `release.yml` from `PackageStandard`, and `standards.yml` from `ProjectGitHubStandard`, now only have to contain what the standard declares: every job, step and value in them must be there, and you may add your own steps, inputs, triggers and jobs, which stay.

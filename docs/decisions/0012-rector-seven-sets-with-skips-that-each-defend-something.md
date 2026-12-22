@@ -1,6 +1,7 @@
 # Rector: seven sets, with skips that each defend something
 
 - **Date:** 2026-08-28 (the package tier)
+- **Partly replaced** by [0054](0054-rector-follows-its-2-9-set-layout-from-2-9-7.md) on 2026-12-22: Rector 2.9 removed the sets `EARLY_RETURN`, `INSTANCEOF` and `PHP_85` and the rule `DeclareStrictTypesRector`, and deprecated five of the skipped rules.
 - **Area:** [README](../../README.md), the package tier
 
 ## Decision

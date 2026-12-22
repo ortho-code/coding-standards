@@ -20,7 +20,7 @@ Every number in the package tier's records was measured against the engine repos
 | [0009](0009-one-script-per-tool-plus-an-aggregate.md) | 2026-08-28 | Toolchain shape: one script per tool, plus an aggregate |
 | [0010](0010-phpunit-thirteen-strictness-flags.md) | 2026-08-28 | PHPUnit: thirteen strictness flags, defaults included — **Partly replaced** by [0041](0041-the-package-tier-requires-phpunit-13.md) |
 | [0011](0011-ecs-per-cs-30-pinned-rather-than-aliased.md) | 2026-08-28 | ECS: PER-CS 3.0, pinned rather than aliased — **Partly replaced** by [0030](0030-per-cs-comes-from-a-prepared-set-and-ecs-carries-the-pin.md) |
-| [0012](0012-rector-seven-sets-with-skips-that-each-defend-something.md) | 2026-08-28 | Rector: seven sets, with skips that each defend something |
+| [0012](0012-rector-seven-sets-with-skips-that-each-defend-something.md) | 2026-08-28 | Rector: seven sets, with skips that each defend something — **Partly replaced** by [0054](0054-rector-follows-its-2-9-set-layout-from-2-9-7.md) |
 | [0013](0013-with-editor-config-is-adopted.md) | 2026-08-28 | `withEditorConfig()` is adopted, and it cost the engine a release — **Replaced** by [0031](0031-spacing-is-stated-in-the-shared-set.md) |
 | [0014](0014-phpstan-floor-6-measured.md) | 2026-08-28 | PHPStan: floor 6, measured |
 | [0015](0015-psalm-error-level-2-unused-code-off-override-adopted.md) | 2026-08-28 | Psalm: errorLevel 2, unused code off, `#[\Override]` adopted |
@@ -62,3 +62,4 @@ Every number in the package tier's records was measured against the engine repos
 | [0051](0051-this-release-requires-engine-0-4-and-is-0-4-0.md) | 2026-09-30 | This release requires engine `^0.4`, and is 0.4.0 |
 | [0052](0052-the-roadmap-is-a-folder-of-items.md) | 2026-12-22 | The roadmap is a folder of numbered items |
 | [0053](0053-decisions-are-numbered-records.md) | 2026-12-22 | Decisions are numbered records |
+| [0054](0054-rector-follows-its-2-9-set-layout-from-2-9-7.md) | 2026-12-22 | Rector follows its 2.9 set layout, from 2.9.7 |
