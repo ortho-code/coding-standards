@@ -2,7 +2,7 @@
 
 What changed in each release, for the repositories that adopt this standard.
 
-## Unreleased
+## 0.4.1 — 2026-12-22
 
 **The shared Rector set runs on Rector 2.9 again.** Rector 2.9 removed sets and a rule the set named, so `rector process` stopped with "Undefined constant" on any repository that installed it.
 Both tiers now require `rector/rector` `^2.9.7`; the next `sync` raises your constraint, and `composer update rector/rector --with-all-dependencies` installs it, since Rector 2.9 also needs a newer PHPStan.
