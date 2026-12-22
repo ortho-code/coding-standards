@@ -5,8 +5,8 @@ What changed in each release, for the repositories that adopt this standard.
 ## 0.4.1 — 2026-12-22
 
 **The shared Rector set runs on Rector 2.9 again.** Rector 2.9 removed sets and a rule the set named, so `rector process` stopped with "Undefined constant" on any repository that installed it.
-Both tiers now require `rector/rector` `^2.9.7`; the next `sync` raises your constraint, and `composer update rector/rector --with-all-dependencies` installs it, since Rector 2.9 also needs a newer PHPStan.
-The set asks for the same rules as before; Rector 2.9 itself deprecated some of them, such as `NewMethodCallWithoutParenthesesRector`, so a run may change less than it used to.
+Both tiers now require `rector/rector` `^2.9.7`; the next `sync` raises your constraint, and `composer update rector/rector --with-all-dependencies` installs it, since Rector 2.9.7 needs PHPStan `^2.4`.
+The PHP rules now run up to the tier's PHP version, where they used to apply only that version's own rules, so the first run after upgrading may propose changes such as `readonly` classes and first-class callables: run `composer app-rector-fix` once.
 
 ## 0.4.0 — 2026-10-01
 
