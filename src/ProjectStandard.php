@@ -26,7 +26,7 @@ use Override;
 
 /**
  * OrthoCode's standard for applications; library packages get their own tier.
- * Its values are what an application can pass today rather than where the standard is heading — every one of them has a ratchet recorded in docs/roadmap.md.
+ * Its values are what an application can pass today rather than where the standard is heading — every one of them has a ratchet recorded in docs/roadmap/0002-the-application-tiers-ratchets.md.
  * CI belongs to a forge companion (ProjectGitHubStandard, ProjectBitbucketStandard), which a consumer declares beside this one.
  */
 final class ProjectStandard extends Standard

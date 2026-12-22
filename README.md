@@ -40,7 +40,7 @@ Write each entry under `## Unreleased` as its change lands, and rename that head
 
 ## What `ProjectStandard` ships
 
-The same shape as the package tier, with its values set to **what an application can pass today** rather than where the standard is heading; every one of them has a ratchet in [`docs/roadmap.md`](docs/roadmap.md).
+The same shape as the package tier, with its values set to **what an application can pass today** rather than where the standard is heading; every one of them has a ratchet in [the roadmap](docs/roadmap/0002-the-application-tiers-ratchets.md).
 
 **Managed blocks** for `.editorconfig` and `.gitignore` — the same editor settings as the package tier, and the same ignore list minus `composer.lock`, which an application commits.
 
@@ -71,7 +71,7 @@ Everything distributed lives under `templates/`, one subdirectory per tier; the 
 
 Tests: `composer app-run-tests`. They assert this package's contribution — the right content wired to the right file — not the engine's rendering, which the engine's own suite pins. Where the standard states the same thing twice, the suite pins the pair: a shipped template's values against the rule that enforces them, and the workflow's call against the script name the standard declares.
 
-Authoring conventions are in [`docs/authoring.md`](docs/authoring.md), the reasoning behind what the standard ships in [`docs/decisions.md`](docs/decisions.md), and what is still open in [`docs/roadmap.md`](docs/roadmap.md); what the engine itself requires is in its own [authoring guide](https://github.com/ortho-code/standards-sync/blob/main/docs/authoring-org-packages.md).
+Authoring conventions are in [`docs/authoring.md`](docs/authoring.md), the reasoning behind what the standard ships in [`docs/decisions/`](docs/decisions/README.md), one record per decision, and what is still open in [`docs/roadmap/`](docs/roadmap/README.md), one file per item; what the engine itself requires is in its own [authoring guide](https://github.com/ortho-code/standards-sync/blob/main/docs/authoring-org-packages.md).
 
 ## License
 
